@@ -98,6 +98,8 @@ DOMAIN,mc.yango.com:@ads,@telemetry
 DOMAIN,metrics.21-school.ru:@ads,@telemetry
 DOMAIN,metrika.kontur.ru:@ads,@telemetry
 DOMAIN,new-adv.ozon.ru
+DOMAIN,o207216.ingest.sentry.io:@ads,@telemetry
+DOMAIN,o207216.ingest.us.sentry.io:@ads,@telemetry
 DOMAIN,o33249.ingest.sentry.io:@ads,@telemetry
 DOMAIN,o33249.ingest.us.sentry.io:@ads,@telemetry
 DOMAIN,o4504926511693824.ingest.sentry.io:@ads,@telemetry
@@ -339,7 +341,7 @@ DOMAIN-SUFFIX,analytics-data.io
 DOMAIN-SUFFIX,analytics.163.com:@ads,@telemetry
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com:@ads,@telemetry
 DOMAIN-SUFFIX,analytics.facebook.com
-DOMAIN-SUFFIX,analytics.tiktok.com
+DOMAIN-SUFFIX,analytics.tiktok.com:@!cn,@ads
 DOMAIN-SUFFIX,analytics.umetrip.com
 DOMAIN-SUFFIX,analytics.vk.com
 DOMAIN-SUFFIX,analytics.vpc.duolingo.com:@ads,@telemetry
@@ -464,7 +466,7 @@ DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,doubleclick.com
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,drmcmm.baidu.com
-DOMAIN-SUFFIX,dt.dbankcloud.ru
+DOMAIN-SUFFIX,dt.dbankcloud.ru:@!cn,@ads
 DOMAIN-SUFFIX,dualstack-logs.amap.com:@ads,@telemetry
 DOMAIN-SUFFIX,duiwai.baidu.com
 DOMAIN-SUFFIX,dup.baidustatic.com
@@ -554,7 +556,7 @@ DOMAIN-SUFFIX,hao123union.baidu.com
 DOMAIN-SUFFIX,hm.baidu.com
 DOMAIN-SUFFIX,hmma.baidu.com
 DOMAIN-SUFFIX,hq-tracking.qq.com
-DOMAIN-SUFFIX,htrace.wetvinfo.com:@ads,@telemetry
+DOMAIN-SUFFIX,htrace.wetvinfo.com:@!cn,@ads,@telemetry
 DOMAIN-SUFFIX,httpool.com
 DOMAIN-SUFFIX,hubcloud.com.cn
 DOMAIN-SUFFIX,hwads-t.api.my7v.com
