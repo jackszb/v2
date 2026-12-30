@@ -32,7 +32,6 @@ DOMAIN,crashlyticsreports-pa.googleapis.com:@cn,@telemetry
 DOMAIN,crl.versign.net
 DOMAIN,databank.worldbank.org
 DOMAIN,datarouter.apps.netherrealm.com
-DOMAIN,dc.applicationinsights.azure.com
 DOMAIN,dc.services.visualstudio.com
 DOMAIN,deribit.cdn.prismic.io
 DOMAIN,deutschewelle.h-cdn.com
@@ -60,7 +59,6 @@ DOMAIN,incoming.telemetry.mozilla.org
 DOMAIN,licdn.cn.cdn20.com
 DOMAIN,link.theplatform.com
 DOMAIN,live-patreon-marketing.pantheonsite.io
-DOMAIN,live.applicationinsights.azure.com
 DOMAIN,log.strm.yandex.ru:@ads,@telemetry
 DOMAIN,marketplace-sentry.wb.ru:@ads,@telemetry
 DOMAIN,mc.yandex.com:@ads,@telemetry
@@ -139,6 +137,8 @@ DOMAIN,stats.dev.telega.info:@ads,@telemetry
 DOMAIN,stats.rustore.ru:@ads,@telemetry
 DOMAIN,stats.telega.info:@ads,@telemetry
 DOMAIN,stats.vk-portal.net:@ads,@telemetry
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
 DOMAIN,stdtime.gov.hk
 DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 DOMAIN,supercell.helpshift.com
@@ -981,6 +981,9 @@ DOMAIN-SUFFIX,adobexdplatform.com
 DOMAIN-SUFFIX,adorevids.com
 DOMAIN-SUFFIX,adporn.cc
 DOMAIN-SUFFIX,adpornu.xyz
+DOMAIN-SUFFIX,ads-api.tiktok.com:@!cn,@ads
+DOMAIN-SUFFIX,ads-sg.tiktok.com:@!cn,@ads
+DOMAIN-SUFFIX,ads.tiktok.com:@!cn,@ads
 DOMAIN-SUFFIX,adskcloud.com
 DOMAIN-SUFFIX,adskcloud.net
 DOMAIN-SUFFIX,adskeng.net
@@ -1417,6 +1420,7 @@ DOMAIN-SUFFIX,alienware.ro
 DOMAIN-SUFFIX,alienware.se
 DOMAIN-SUFFIX,alienware.us
 DOMAIN-SUFFIX,alive-project.com
+DOMAIN-SUFFIX,alive.bar
 DOMAIN-SUFFIX,aliveipc.com
 DOMAIN-SUFFIX,aliveitsm.com
 DOMAIN-SUFFIX,aliveprofiler.com
@@ -1713,8 +1717,9 @@ DOMAIN-SUFFIX,analsaga.com
 DOMAIN-SUFFIX,analscreen.com
 DOMAIN-SUFFIX,analtime.org
 DOMAIN-SUFFIX,analvids.com
+DOMAIN-SUFFIX,analytics-sg.tiktok.com:@!cn,@telemetry
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com:@ads,@telemetry
-DOMAIN-SUFFIX,analytics.tiktok.com:@!cn,@ads
+DOMAIN-SUFFIX,analytics.tiktok.com:@!cn,@telemetry
 DOMAIN-SUFFIX,analytics.vpc.duolingo.com:@ads,@telemetry
 DOMAIN-SUFFIX,analytictech.com
 DOMAIN-SUFFIX,anandtech.com
@@ -2173,6 +2178,7 @@ DOMAIN-SUFFIX,applexpo.net
 DOMAIN-SUFFIX,applezh.com
 DOMAIN-SUFFIX,applf.com
 DOMAIN-SUFFIX,applfe.com
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,applicationinsights.io
 DOMAIN-SUFFIX,applicationinsights.net
 DOMAIN-SUFFIX,applle.com
@@ -9355,6 +9361,7 @@ DOMAIN-SUFFIX,google-access.net
 DOMAIN-SUFFIX,google-syndication.com
 DOMAIN-SUFFIX,google.ad
 DOMAIN-SUFFIX,google.ae
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,google.al
 DOMAIN-SUFFIX,google.am
 DOMAIN-SUFFIX,google.as
@@ -11161,7 +11168,6 @@ DOMAIN-SUFFIX,imtagram.com
 DOMAIN-SUFFIX,imtintl.com
 DOMAIN-SUFFIX,imzog.com
 DOMAIN-SUFFIX,in-bank.ru
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
 DOMAIN-SUFFIX,inaporn.com
 DOMAIN-SUFFIX,inasian.club
 DOMAIN-SUFFIX,inbox.ru
@@ -11306,6 +11312,7 @@ DOMAIN-SUFFIX,instawank.com
 DOMAIN-SUFFIX,instgram.com
 DOMAIN-SUFFIX,instituteofwar.org
 DOMAIN-SUFFIX,insuyo.xyz
+DOMAIN-SUFFIX,int-azure-api.net
 DOMAIN-SUFFIX,intagram.com
 DOMAIN-SUFFIX,intagrm.com
 DOMAIN-SUFFIX,intc.com
@@ -14754,6 +14761,7 @@ DOMAIN-SUFFIX,namemybeats.com
 DOMAIN-SUFFIX,namethatporn.com
 DOMAIN-SUFFIX,namethatpornad.com
 DOMAIN-SUFFIX,nan-net.com
+DOMAIN-SUFFIX,nano.org
 DOMAIN-SUFFIX,nantobank.co.jp
 DOMAIN-SUFFIX,naoconto.com
 DOMAIN-SUFFIX,napiszex.com
@@ -19376,6 +19384,7 @@ DOMAIN-SUFFIX,starlink.com
 DOMAIN-SUFFIX,starott.com
 DOMAIN-SUFFIX,starp2p.com
 DOMAIN-SUFFIX,starplus.com
+DOMAIN-SUFFIX,starrails.com
 DOMAIN-SUFFIX,starship-ent.com
 DOMAIN-SUFFIX,starsze.icu
 DOMAIN-SUFFIX,start.com
@@ -20866,6 +20875,7 @@ DOMAIN-SUFFIX,usocial.pro
 DOMAIN-SUFFIX,usvimosquito.com
 DOMAIN-SUFFIX,usvimosquitoproject.com
 DOMAIN-SUFFIX,utdstc.com
+DOMAIN-SUFFIX,utopia.cool
 DOMAIN-SUFFIX,uug22.com
 DOMAIN-SUFFIX,uug23.com
 DOMAIN-SUFFIX,uug25.com
@@ -22187,6 +22197,7 @@ DOMAIN-SUFFIX,willyporn.com
 DOMAIN-SUFFIX,wimpmusic.com
 DOMAIN-SUFFIX,windows
 DOMAIN-SUFFIX,windows-int.net
+DOMAIN-SUFFIX,windows-ppe.net
 DOMAIN-SUFFIX,windows.com
 DOMAIN-SUFFIX,windows.net
 DOMAIN-SUFFIX,windows.nl
